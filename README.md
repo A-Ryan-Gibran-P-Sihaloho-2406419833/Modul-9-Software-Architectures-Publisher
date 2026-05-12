@@ -5,3 +5,8 @@ Program publisher akan mengirimkan 5 data (event) ke *message broker* dalam satu
 
 **b. URL "amqp://guest:guest@localhost:5672" sama dengan yang ada di program subscriber, apa artinya?**
 Artinya, baik program *publisher* maupun *subscriber* terhubung ke *instance* (server) RabbitMQ (*message broker*) yang sama persis. Program *publisher* menggunakan URL tersebut untuk mengetahui ke mana ia harus mengirim (mempublikasikan) antrean pesan, sedangkan program *subscriber* menggunakan URL yang sama untuk mendengarkan dan mengambil (mengonsumsi) pesan-pesan tersebut dari server yang sama.
+
+## Menjalankan RabbitMQ sebagai Message Broker
+Berikut adalah tampilan RabbitMQ Management UI yang berhasil dijalankan menggunakan Docker:
+
+![RabbitMQ Running](img.png)
