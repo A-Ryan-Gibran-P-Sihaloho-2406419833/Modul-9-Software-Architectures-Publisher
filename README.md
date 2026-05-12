@@ -10,3 +10,10 @@ Artinya, baik program *publisher* maupun *subscriber* terhubung ke *instance* (s
 Berikut adalah tampilan RabbitMQ Management UI yang berhasil dijalankan menggunakan Docker:
 
 ![RabbitMQ Running](img.png)
+
+## Sending and Processing Event
+
+![Terminal Activity](img_1.png)
+
+**Apa yang terjadi?**
+Ketika menjalankan perintah `cargo run` pada direktori publisher, program publisher mengirimkan 5 data event secara berurutan ke *message broker* (RabbitMQ). Kemudian, program subscriber yang sedang *listening* ke *message broker* yang sama mengambil antrean pesan tersebut dan memprosesnya (mencetaknya ke terminal).
